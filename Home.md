@@ -18,6 +18,8 @@ Version 2: Planned on 1.1.2017 Goals:
 * make the hardware & boat smaller, 
 * turn it into a foiling catamaran, 
 * add a wind direction sensor and accelerometer, use it to adjust wing sail & rudder angle and capsize prevention. 
+
+
 ***
 
 Status: Jan 2, 2017: 
